@@ -1,0 +1,847 @@
+﻿[TriggerTypes]
+// Defines all trigger variable types to be used by the Script Editor
+// Key: type name
+// Value 0: first game version in which this type is valid
+// Value 1: flag (0 or 1) indicating if this type can be a global variable
+// Value 2: flag (0 or 1) indicating if this type can be used with comparison operators
+// Value 3: string to display in the editor
+// Value 4: base type, used only for custom types
+// Value 5: import type, for strings which represent files (optional)
+// Value 6: flag (0 or 1) indicating to treat this type as the base type in the editor
+
+// Trigger Variable Types
+// These are sorted so that they appear as such in the Variables dialog.
+framehandle=2,1,1,WESTRING_TRIGTYPE_framehandle
+frameevents=2,0,1,Frame Event,string
+frametype=2,0,1,Frame Type,string
+
+
+//***************************************************************************
+[TriggerParams]
+// Defines possible values for variable types
+// Key: arbitrary text
+// Value 0: first game version in which this parameter is valid
+// Value 1: variable type
+// Value 2: code text (used in script)
+// Value 3: display text
+//
+// Note: If the code text is a literal string, surround it with backward single quotes (`),
+//       and they will be converted to double quotes in the script.
+//
+
+OSKEY_BACKSPACE=2,oskeytype,OSKEY_BACKSPACE,Backspace
+OSKEY_TAB=2,oskeytype,OSKEY_TAB,Tab
+OSKEY_CLEAR=2,oskeytype,OSKEY_CLEAR,Clear
+OSKEY_SHIFT=2,oskeytype,OSKEY_SHIFT,Shift
+OSKEY_CONTROL=2,oskeytype,OSKEY_CONTROL,Control
+OSKEY_ALT=2,oskeytype,OSKEY_ALT,Alt
+OSKEY_PAUSE=2,oskeytype,OSKEY_PAUSE,Pause
+OSKEY_CAPSLOCK=2,oskeytype,OSKEY_CAPSLOCK,Caps Lock
+OSKEY_KANA=2,oskeytype,OSKEY_KANA,Kana
+OSKEY_HANGUL=2,oskeytype,OSKEY_HANGUL,Hangul
+OSKEY_JUNJA=2,oskeytype,OSKEY_JUNJA,Junja
+OSKEY_FINAL=2,oskeytype,OSKEY_FINAL,Final
+OSKEY_HANJA=2,oskeytype,OSKEY_HANJA,Hanja
+OSKEY_KANJI=2,oskeytype,OSKEY_KANJI,Kanji
+OSKEY_ESCAPE=2,oskeytype,OSKEY_ESCAPE,Escape
+OSKEY_CONVERT=2,oskeytype,OSKEY_CONVERT,Convert
+OSKEY_NONCONVERT=2,oskeytype,OSKEY_NONCONVERT,Non-Convert
+OSKEY_ACCEPT=2,oskeytype,OSKEY_ACCEPT,Accept
+OSKEY_MODECHANGE=2,oskeytype,OSKEY_MODECHANGE,Mode Change
+OSKEY_SPACE=2,oskeytype,OSKEY_SPACE,Space
+OSKEY_PAGEUP=2,oskeytype,OSKEY_PAGEUP,Page Up
+OSKEY_PAGEDOWN=2,oskeytype,OSKEY_PAGEDOWN,Page DOwn
+OSKEY_END=2,oskeytype,OSKEY_END,End
+OSKEY_HOME=2,oskeytype,OSKEY_HOME,Home
+OSKEY_LEFT=2,oskeytype,OSKEY_LEFT,Left
+OSKEY_UP=2,oskeytype,OSKEY_UP,Up
+OSKEY_RIGHT=2,oskeytype,OSKEY_RIGHT,Right
+OSKEY_DOWN=2,oskeytype,OSKEY_DOWN,Down
+OSKEY_SELECT=2,oskeytype,OSKEY_SELECT,Select
+OSKEY_PRINT=2,oskeytype,OSKEY_PRINT,Print
+OSKEY_EXECUTE=2,oskeytype,OSKEY_EXECUTE,Execute
+OSKEY_PRINTSCREEN=2,oskeytype,OSKEY_PRINTSCREEN,Print Screen
+OSKEY_INSERT=2,oskeytype,OSKEY_INSERT,Insert
+OSKEY_DELETE=2,oskeytype,OSKEY_DELETE,Delete
+OSKEY_HELP=2,oskeytype,OSKEY_HELP,Help
+OSKEY_0=2,oskeytype,OSKEY_0,0
+OSKEY_1=2,oskeytype,OSKEY_1,1
+OSKEY_2=2,oskeytype,OSKEY_2,2
+OSKEY_3=2,oskeytype,OSKEY_3,3
+OSKEY_4=2,oskeytype,OSKEY_4,4
+OSKEY_5=2,oskeytype,OSKEY_5,5
+OSKEY_6=2,oskeytype,OSKEY_6,6
+OSKEY_7=2,oskeytype,OSKEY_7,7
+OSKEY_8=2,oskeytype,OSKEY_8,8
+OSKEY_9=2,oskeytype,OSKEY_9,9
+OSKEY_A=2,oskeytype,OSKEY_A,A
+OSKEY_B=2,oskeytype,OSKEY_B,B
+OSKEY_C=2,oskeytype,OSKEY_C,C
+OSKEY_D=2,oskeytype,OSKEY_D,D
+OSKEY_E=2,oskeytype,OSKEY_E,E
+OSKEY_F=2,oskeytype,OSKEY_F,F
+OSKEY_G=2,oskeytype,OSKEY_G,G
+OSKEY_H=2,oskeytype,OSKEY_H,H
+OSKEY_I=2,oskeytype,OSKEY_I,I
+OSKEY_J=2,oskeytype,OSKEY_J,J
+OSKEY_K=2,oskeytype,OSKEY_K,K
+OSKEY_L=2,oskeytype,OSKEY_L,L
+OSKEY_M=2,oskeytype,OSKEY_M,M
+OSKEY_N=2,oskeytype,OSKEY_N,N
+OSKEY_O=2,oskeytype,OSKEY_O,O
+OSKEY_P=2,oskeytype,OSKEY_P,P
+OSKEY_Q=2,oskeytype,OSKEY_Q,Q
+OSKEY_R=2,oskeytype,OSKEY_R,R
+OSKEY_S=2,oskeytype,OSKEY_S,S
+OSKEY_T=2,oskeytype,OSKEY_T,T
+OSKEY_U=2,oskeytype,OSKEY_U,U
+OSKEY_V=2,oskeytype,OSKEY_V,V
+OSKEY_W=2,oskeytype,OSKEY_W,W
+OSKEY_X=2,oskeytype,OSKEY_X,X
+OSKEY_Y=2,oskeytype,OSKEY_Y,Y
+OSKEY_Z=2,oskeytype,OSKEY_Z,Z
+OSKEY_LMETA=2,oskeytype,OSKEY_LMETA,Left Meta
+OSKEY_RMETA=2,oskeytype,OSKEY_RMETA,Right Meta
+OSKEY_APPS=2,oskeytype,OSKEY_APPS,Apps
+OSKEY_SLEEP=2,oskeytype,OSKEY_SLEEP,Sleep
+OSKEY_NUMPAD0=2,oskeytype,OSKEY_NUMPAD0,NUMPAD 0
+OSKEY_NUMPAD1=2,oskeytype,OSKEY_NUMPAD1,NUMPAD 1
+OSKEY_NUMPAD2=2,oskeytype,OSKEY_NUMPAD2,NUMPAD 2
+OSKEY_NUMPAD3=2,oskeytype,OSKEY_NUMPAD3,NUMPAD 3
+OSKEY_NUMPAD4=2,oskeytype,OSKEY_NUMPAD4,NUMPAD 4
+OSKEY_NUMPAD5=2,oskeytype,OSKEY_NUMPAD5,NUMPAD 5
+OSKEY_NUMPAD6=2,oskeytype,OSKEY_NUMPAD6,NUMPAD 6
+OSKEY_NUMPAD7=2,oskeytype,OSKEY_NUMPAD7,NUMPAD 7
+OSKEY_NUMPAD8=2,oskeytype,OSKEY_NUMPAD8,NUMPAD 8
+OSKEY_NUMPAD9=2,oskeytype,OSKEY_NUMPAD9,NUMPAD 9
+OSKEY_MULTIPLY=2,oskeytype,OSKEY_MULTIPLY,Multiply
+OSKEY_ADD=2,oskeytype,OSKEY_ADD,Add
+OSKEY_SEPARATOR=2,oskeytype,OSKEY_SEPARATOR,Separator
+OSKEY_SUBTRACT=2,oskeytype,OSKEY_SUBTRACT,Subtract
+OSKEY_DECIMAL=2,oskeytype,OSKEY_DECIMAL,Decimal
+OSKEY_DIVIDE=2,oskeytype,OSKEY_DIVIDE,Divide
+OSKEY_F1=2,oskeytype,OSKEY_F1,F1
+OSKEY_F2=2,oskeytype,OSKEY_F2,F2
+OSKEY_F3=2,oskeytype,OSKEY_F3,F3
+OSKEY_F4=2,oskeytype,OSKEY_F4,F4
+OSKEY_F5=2,oskeytype,OSKEY_F5,F5
+OSKEY_F6=2,oskeytype,OSKEY_F6,F6
+OSKEY_F7=2,oskeytype,OSKEY_F7,F7
+OSKEY_F8=2,oskeytype,OSKEY_F8,F8
+OSKEY_F9=2,oskeytype,OSKEY_F9,F9
+OSKEY_F10=2,oskeytype,OSKEY_F10,F10
+OSKEY_F11=2,oskeytype,OSKEY_F11,F11
+OSKEY_F12=2,oskeytype,OSKEY_F12,F12
+OSKEY_F13=2,oskeytype,OSKEY_F13,F13
+OSKEY_F14=2,oskeytype,OSKEY_F14,F14
+OSKEY_F15=2,oskeytype,OSKEY_F15,F15
+OSKEY_F16=2,oskeytype,OSKEY_F16,F16
+OSKEY_F17=2,oskeytype,OSKEY_F17,F17
+OSKEY_F18=2,oskeytype,OSKEY_F18,F18
+OSKEY_F19=2,oskeytype,OSKEY_F19,F19
+OSKEY_F20=2,oskeytype,OSKEY_F20,F20
+OSKEY_F21=2,oskeytype,OSKEY_F21,F21
+OSKEY_F22=2,oskeytype,OSKEY_F22,F22
+OSKEY_F23=2,oskeytype,OSKEY_F23,F23
+OSKEY_F24=2,oskeytype,OSKEY_F24,F24
+OSKEY_NUMLOCK=2,oskeytype,OSKEY_NUMLOCK,Num Lock
+OSKEY_SCROLLLOCK=2,oskeytype,OSKEY_SCROLLLOCK,Scroll Lock
+OSKEY_OEM_NEC_EQUAL=2,oskeytype,OSKEY_OEM_NEC_EQUAL,Nec Equal
+OSKEY_OEM_FJ_JISHO=2,oskeytype,OSKEY_OEM_FJ_JISHO,Jisho
+OSKEY_OEM_FJ_MASSHOU=2,oskeytype,OSKEY_OEM_FJ_MASSHOU,Masshou
+OSKEY_OEM_FJ_TOUROKU=2,oskeytype,OSKEY_OEM_FJ_TOUROKU,Touroku
+OSKEY_OEM_FJ_LOYA=2,oskeytype,OSKEY_OEM_FJ_LOYA,Loya
+OSKEY_OEM_FJ_ROYA=2,oskeytype,OSKEY_OEM_FJ_ROYA,Roya
+OSKEY_LSHIFT=2,oskeytype,OSKEY_LSHIFT,Left Shift
+OSKEY_RSHIFT=2,oskeytype,OSKEY_RSHIFT,Right Shift
+OSKEY_LCONTROL=2,oskeytype,OSKEY_LCONTROL,Left Control
+OSKEY_RCONTROL=2,oskeytype,OSKEY_RCONTROL,Right Control
+OSKEY_LALT=2,oskeytype,OSKEY_LALT,Left Alt
+OSKEY_RALT=2,oskeytype,OSKEY_RALT,Right Alt
+OSKEY_BROWSER_BACK=2,oskeytype,OSKEY_BROWSER_BACK,Browser Back
+OSKEY_BROWSER_FORWARD=2,oskeytype,OSKEY_BROWSER_FORWARD,Browser Forward
+OSKEY_BROWSER_REFRESH=2,oskeytype,OSKEY_BROWSER_REFRESH,Browser Refresh
+OSKEY_BROWSER_STOP=2,oskeytype,OSKEY_BROWSER_STOP,Browser Stop
+OSKEY_BROWSER_SEARCH=2,oskeytype,OSKEY_BROWSER_SEARCH,Browser Search
+OSKEY_BROWSER_FAVORITES=2,oskeytype,OSKEY_BROWSER_FAVORITES,Browser Favorites
+OSKEY_BROWSER_HOME=2,oskeytype,OSKEY_BROWSER_HOME,Browser Home
+OSKEY_VOLUME_MUTE=2,oskeytype,OSKEY_VOLUME_MUTE,Volume Mute
+OSKEY_VOLUME_DOWN=2,oskeytype,OSKEY_VOLUME_DOWN,Volume Down
+OSKEY_VOLUME_UP=2,oskeytype,OSKEY_VOLUME_UP,Volume Up
+OSKEY_MEDIA_NEXT_TRACK=2,oskeytype,OSKEY_MEDIA_NEXT_TRACK,Media Next Track
+OSKEY_MEDIA_PREV_TRACK=2,oskeytype,OSKEY_MEDIA_PREV_TRACK,Media Previous Track
+OSKEY_MEDIA_STOP=2,oskeytype,OSKEY_MEDIA_STOP,Media Stop
+OSKEY_MEDIA_PLAY_PAUSE=2,oskeytype,OSKEY_MEDIA_PLAY_PAUSE,Media Play/Pause
+OSKEY_LAUNCH_MAIL=2,oskeytype,OSKEY_LAUNCH_MAIL,Launch Mail
+OSKEY_LAUNCH_MEDIA_SELECT=2,oskeytype,OSKEY_LAUNCH_MEDIA_SELECT,Launch Media Select
+OSKEY_LAUNCH_APP1=2,oskeytype,OSKEY_LAUNCH_APP1,App 1
+OSKEY_LAUNCH_APP2=2,oskeytype,OSKEY_LAUNCH_APP2,App 2
+OSKEY_OEM_1=2,oskeytype,OSKEY_OEM_1,OEM 1
+OSKEY_OEM_PLUS=2,oskeytype,OSKEY_OEM_PLUS,OEM Plus
+OSKEY_OEM_COMMA=2,oskeytype,OSKEY_OEM_COMMA,OEM Comma
+OSKEY_OEM_MINUS=2,oskeytype,OSKEY_OEM_MINUS,OEM Minus
+OSKEY_OEM_PERIOD=2,oskeytype,OSKEY_OEM_PERIOD,OEM Period
+OSKEY_OEM_2=2,oskeytype,OSKEY_OEM_2,OEM 2
+OSKEY_OEM_3=2,oskeytype,OSKEY_OEM_3,OEM 3
+OSKEY_OEM_4=2,oskeytype,OSKEY_OEM_4,OEM 4
+OSKEY_OEM_5=2,oskeytype,OSKEY_OEM_5,OEM 5
+OSKEY_OEM_6=2,oskeytype,OSKEY_OEM_6,OEM 6
+OSKEY_OEM_7=2,oskeytype,OSKEY_OEM_7,OEM 7
+OSKEY_OEM_8=2,oskeytype,OSKEY_OEM_8,OEM 8
+OSKEY_OEM_AX=2,oskeytype,OSKEY_OEM_AX,OEM AX
+OSKEY_OEM_102=2,oskeytype,OSKEY_OEM_102,OEM 102
+OSKEY_ICO_HELP=2,oskeytype,OSKEY_ICO_HELP,ICO Help
+OSKEY_ICO_00=2,oskeytype,OSKEY_ICO_00,ICO 00
+OSKEY_PROCESSKEY=2,oskeytype,OSKEY_PROCESSKEY,Process Key
+OSKEY_ICO_CLEAR=2,oskeytype,OSKEY_ICO_CLEAR,ICO Clear 
+OSKEY_PACKET=2,oskeytype,OSKEY_PACKET,Packet
+OSKEY_OEM_RESET=2,oskeytype,OSKEY_OEM_RESET,OEM Reset
+OSKEY_OEM_JUMP=2,oskeytype,OSKEY_OEM_JUMP,OEM Jump
+OSKEY_OEM_PA1=2,oskeytype,OSKEY_OEM_PA1,OEM PA1
+OSKEY_OEM_PA2=2,oskeytype,OSKEY_OEM_PA2,OEM PA2
+OSKEY_OEM_PA3=2,oskeytype,OSKEY_OEM_PA3,OEM PA3
+OSKEY_OEM_WSCTRL=2,oskeytype,OSKEY_OEM_WSCTRL,OEM WSCTRL
+OSKEY_OEM_CUSEL=2,oskeytype,OSKEY_OEM_CUSEL,OEM CUSEL
+OSKEY_OEM_ATTN=2,oskeytype,OSKEY_OEM_ATTN,OEM ATTN
+OSKEY_OEM_FINISH=2,oskeytype,OSKEY_OEM_FINISH,OEM Finish
+OSKEY_OEM_COPY=2,oskeytype,OSKEY_OEM_COPY,OEM Copy
+OSKEY_OEM_AUTO=2,oskeytype,OSKEY_OEM_AUTO,OEM Auto
+OSKEY_OEM_ENLW=2,oskeytype,OSKEY_OEM_ENLW,OEM ENLW
+OSKEY_OEM_BACKTAB=2,oskeytype,OSKEY_OEM_BACKTAB,OEM Backtab
+OSKEY_ATTN=2,oskeytype,OSKEY_ATTN,ATTN
+OSKEY_CRSEL=2,oskeytype,OSKEY_CRSEL,CRSEL
+OSKEY_EXSEL=2,oskeytype,OSKEY_EXSEL,EXSEL
+OSKEY_EREOF=2,oskeytype,OSKEY_EREOF,EREOF
+OSKEY_PLAY=2,oskeytype,OSKEY_PLAY,Play
+OSKEY_ZOOM=2,oskeytype,OSKEY_ZOOM,Zoom
+OSKEY_NONAME=2,oskeytype,OSKEY_NONAME,No Name
+OSKEY_PA1=2,oskeytype,OSKEY_PA1,PA1
+OSKEY_OEM_CLEAR=2,oskeytype,OSKEY_OEM_CLEAR,OEM Clear
+
+OSKEYMETA_NONE=2,oskeytypemeta,0,None
+OSKEYMETA_SHIFT=2,oskeytypemeta,1,Shift
+OSKEYMETA_CONTROL=2,oskeytypemeta,2,Control
+OSKEYMETA_ALT=2,oskeytypemeta,4,Alt
+OSKEYMETA_WINDOWS=2,oskeytypemeta,8,Windows
+
+OSKEY_KEYDOWN=2,oskeydown,true,Pressed
+OSKEY_KEYUP=2,oskeydown,false,Released
+
+TextChannelAll=2,textchannel,0,All
+TextChannelAllies=2,textchannel,1,Allies
+TextChannelObservers=2,textchannel,2,Observers
+TextChannelPrivate=2,textchannel,3,Private
+
+GenFrameEventVar=2,frameeventvar,|bt_genericFrameEvent|,YouShouldNotSeeThis
+
+GenFrameEventClick=2,genericframeeventtype,1.0,WE_STRING_FRAMEEVENT_CONTROL_CLICK
+GenFrameEventMouseEnter=2,genericframeeventtype,2.0,WE_STRING_FRAMEEVENT_MOUSE_ENTER
+GenFrameEventMouseLeave=2,genericframeeventtype,3.0,WE_STRING_FRAMEEVENT_MOUSE_LEAVE
+GenFrameEventMouseUp=2,genericframeeventtype,4.0,WE_STRING_FRAMEEVENT_MOUSE_UP
+GenFrameEventMouseDown=2,genericframeeventtype,5.0,WE_STRING_FRAMEEVENT_MOUSE_DOWN
+GenFrameEventMouseWheel=2,genericframeeventtype,6.0,WE_STRING_FRAMEEVENT_MOUSE_WHEEL
+GenFrameEventMouseDoubleClick=2,genericframeeventtype,7.0,WE_STRING_FRAMEEVENT_MOUSE_DOUBLECLICK
+GenFrameEventCheckboxChecked=2,genericframeeventtype,8.0,WE_STRING_FRAMEEVENT_CHECKBOX_CHECKED
+GenFrameEventCheckboxUnchecked=2,genericframeeventtype,9.0,WE_STRING_FRAMEEVENT_CHECKBOX_UNCHECKED
+GenFrameEventEditboxTextChanged=2,genericframeeventtype,10.0,WE_STRING_FRAMEEVENT_EDITBOX_TEXT_CHANGED
+GenFrameEventEditboxEnter=2,genericframeeventtype,11.0,WE_STRING_FRAMEEVENT_EDITBOX_ENTER
+GenFrameEventPopupMenuItemChanged=2,genericframeeventtype,12.0,WE_STRING_FRAMEEVENT_POPUPMENU_ITEM_CHANGED
+GenFrameEventSpriteAnimUpdate=2,genericframeeventtype,13.0,WE_STRING_FRAMEEVENT_SPRITE_ANIM_UPDATE
+GenFrameEventSliderValueChanged=2,genericframeeventtype,14.0,WE_STRING_FRAMEEVENT_SLIDER_VALUE_CHANGED
+GenFrameEventDialogCancel=2,genericframeeventtype,15.0,WE_STRING_FRAMEEVENT_DIALOG_CANCEL
+GenFrameEventDialogAccept=2,genericframeeventtype,16.0,WE_STRING_FRAMEEVENT_DIALOG_ACCEPT
+
+OriginFrameGameUI=2,originframetype,ORIGIN_FRAME_GAME_UI,WE_STRING_ORIGIN_FRAME_GAME_UI
+OriginFrameCommandButton=2,originframetype,ORIGIN_FRAME_COMMAND_BUTTON,WE_STRING_ORIGIN_FRAME_COMMAND_BUTTON
+OriginFrameHeroBar=2,originframetype,ORIGIN_FRAME_HERO_BAR,WE_STRING_ORIGIN_FRAME_HERO_BAR
+OriginFrameHeroButton=2,originframetype,ORIGIN_FRAME_HERO_BUTTON,WE_STRING_ORIGIN_FRAME_HERO_BUTTON
+OriginFrameHeroHPBar=2,originframetype,ORIGIN_FRAME_HERO_HP_BAR,WE_STRING_ORIGIN_FRAME_HERO_HP_BAR
+OriginFrameHeroManaBar=2,originframetype,ORIGIN_FRAME_HERO_MANA_BAR,WE_STRING_ORIGIN_FRAME_HERO_MANA_BAR
+OriginFrameHeroButtonIndicator=2,originframetype,ORIGIN_FRAME_HERO_BUTTON_INDICATOR,WE_STRING_ORIGIN_FRAME_HERO_BUTTON_INDICATOR
+OriginFrameHeroButton=2,originframetype,ORIGIN_FRAME_ITEM_BUTTON,WE_STRING_ORIGIN_FRAME_ITEM_BUTTON
+OriginFrameMinimap=2,originframetype,ORIGIN_FRAME_MINIMAP,WE_STRING_ORIGIN_FRAME_MINIMAP
+OriginFrameMinimapButton=2,originframetype,ORIGIN_FRAME_MINIMAP_BUTTON,WE_STRING_ORIGIN_FRAME_MINIMAP_BUTTON
+OriginFrameSystemButton=2,originframetype,ORIGIN_FRAME_SYSTEM_BUTTON,WE_STRING_ORIGIN_FRAME_SYSTEM_BUTTON
+OriginFrameTooltip=2,originframetype,ORIGIN_FRAME_TOOLTIP,WE_STRING_ORIGIN_FRAME_TOOLTIP
+OriginFrameUberTooltip=2,originframetype,ORIGIN_FRAME_UBERTOOLTIP,WE_STRING_ORIGIN_FRAME_UBERTOOLTIP
+OriginFrameChatMsg=2,originframetype,ORIGIN_FRAME_CHAT_MSG,WE_STRING_ORIGIN_FRAME_CHAT_MSG
+OriginFrameUnitMsg=2,originframetype,ORIGIN_FRAME_UNIT_MSG,WE_STRING_ORIGIN_FRAME_UNIT_MSG
+OriginFrameTopMsg=2,originframetype,ORIGIN_FRAME_TOP_MSG,WE_STRING_ORIGIN_FRAME_TOP_MSG
+OriginFramePortrait=2,originframetype,ORIGIN_FRAME_PORTRAIT,WE_STRING_ORIGIN_FRAME_PORTRAIT
+OriginFrameWorldFrame=2,originframetype,ORIGIN_FRAME_WORLD_FRAME,WE_STRING_ORIGIN_FRAME_WORLD_FRAME
+OriginFrameSimpleUIParent=2,originframetype,ORIGIN_FRAME_SIMPLE_UI_PARENT,WE_STRING_ORIGIN_FRAME_SIMPLE_UI_PARENT
+OriginFramePortraitHPText=2,originframetype,ORIGIN_FRAME_PORTRAIT_HP_TEXT,WE_STRING_ORIGIN_FRAME_PORTRAIT_HP_TEXT
+OriginFramePortraitManaText=2,originframetype,ORIGIN_FRAME_PORTRAIT_MANA_TEXT,WE_STRING_ORIGIN_FRAME_PORTRAIT_MANA_TEXT
+OriginFrameUnitPanelBuffBar=2,originframetype,ORIGIN_FRAME_UNIT_PANEL_BUFF_BAR,WE_STRING_ORIGIN_FRAME_UNIT_PANEL_BUFF_BAR
+OriginFrameUnitPanelBuffBarLabel=2,originframetype,ORIGIN_FRAME_UNIT_PANEL_BUFF_BAR_LABEL,WE_STRING_ORIGIN_FRAME_UNIT_PANEL_BUFF_BAR_LABEL
+
+FramePointTopLeft=2,framepointtype,FRAMEPOINT_TOPLEFT,WE_STRING_FRAMEPOINT_TOPLEFT
+FramePointTop=2,framepointtype,FRAMEPOINT_TOP,WE_STRING_FRAMEPOINT_TOP
+FramePointTopRight=2,framepointtype,FRAMEPOINT_TOPRIGHT,WE_STRING_FRAMEPOINT_TOPRIGHT
+FramePointLeft=2,framepointtype,FRAMEPOINT_LEFT,WE_STRING_FRAMEPOINT_LEFT
+FramePointCenter=2,framepointtype,FRAMEPOINT_CENTER,WE_STRING_FRAMEPOINT_CENTER
+FramePointRight=2,framepointtype,FRAMEPOINT_RIGHT,WE_STRING_FRAMEPOINT_RIGHT
+FramePointBottomLeft=2,framepointtype,FRAMEPOINT_BOTTOMLEFT,WE_STRING_FRAMEPOINT_BOTTOMLEFT
+FramePointBottom=2,framepointtype,FRAMEPOINT_BOTTOM,WE_STRING_FRAMEPOINT_BOTTOM
+FramePointBottomRight=2,framepointtype,FRAMEPOINT_BOTTOMRIGHT,WE_STRING_FRAMEPOINT_BOTTOMRIGHT
+
+FrameTypeBACKDROP=2,frametype,BACKDROP,Backdrop
+FrameTypeBUTTON=2,frametype,BUTTON,Button
+FrameTypeCHATDISPLAY=2,frametype,CHATDISPLAY,Chat Display
+FrameTypeCHECKBOX=2,frametype,CHECKBOX,Checkbox
+FrameTypeCONTROL=2,frametype,CONTROL,Control
+FrameTypeDIALOG=2,frametype,DIALOG,Dialog
+FrameTypeEDITBOX=2,frametype,EDITBOX,Editbox
+FrameTypeFRAME=2,frametype,FRAME,Frame
+FrameTypeGLUEBUTTON=2,frametype,GLUEBUTTON,Glue Button
+FrameTypeGLUECHECKBOX=2,frametype,GLUECHECKBOX,Glue Checkbox
+FrameTypeGLUEEDITBOX=2,frametype,GLUEEDITBOX,Glue Editbox
+FrameTypeGLUEPOPUPMENU=2,frametype,GLUEPOPUPMENU,Glue Popup Menu
+FrameTypeGLUETEXTBUTTON=2,frametype,GLUETEXTBUTTON,Glue Text Button
+FrameTypeHIGHLIGHT=2,frametype,HIGHLIGHT,Highlight
+FrameTypeLISTBOX=2,frametype,LISTBOX,Listbox
+FrameTypeMENU=2,frametype,MENU,Menu
+FrameTypeMODEL=2,frametype,MODEL,Model
+FrameTypePOPUPMENU=2,frametype,POPUPMENU,Popup Menu
+FrameTypeSCROLLBAR=2,frametype,SCROLLBAR,Scrollbar
+FrameTypeSIMPLEBUTTON=2,frametype,SIMPLEBUTTON,Simple Button
+FrameTypeSIMPLECHECKBOX=2,frametype,SIMPLECHECKBOX,Simple Checkbox
+FrameTypeSIMPLEFRAME=2,frametype,SIMPLEFRAME,Simple Frame
+FrameTypeSIMPLESTATUSBAR=2,frametype,SIMPLESTATUSBAR,Simple Statusbar
+FrameTypeSLASHCHATBOX=2,frametype,SLASHCHATBOX,Slash Chatbox
+FrameTypeSLIDER=2,frametype,SLIDER,Slider
+FrameTypeSPRITE=2,frametype,SPRITE,Sprite
+FrameTypeTEXT=2,frametype,TEXT,Text
+FrameTypeTEXTAREA=2,frametype,TEXTAREA,Text Area
+FrameTypeTEXTBUTTON=2,frametype,TEXTBUTTON,Text Button
+FrameTypeTIMERTEXT=2,frametype,TIMERTEXT,Timer Text
+
+TextJustifyTop=2,textaligntype,TEXT_JUSTIFY_TOP,Top
+TextJustifyBottom=2,textaligntype,TEXT_JUSTIFY_BOTTOM,Bottom
+TextJustifyMiddle=2,textaligntype,TEXT_JUSTIFY_MIDDLE,Middle
+TextJustifyCenter=2,textaligntype,TEXT_JUSTIFY_CENTER,Center
+TextJustifyLeft=2,textaligntype,TEXT_JUSTIFY_LEFT,Left
+TextJustifyRight=2,textaligntype,TEXT_JUSTIFY_RIGHT,Right
+
+FrameTextureStretch=2,frametexturemode,0,Stretch
+FrameTextureTile=2,frametexturemode,1,Tile
+
+//***************************************************************************
+[TriggerEvents]
+// Defines events available in the editor
+// Key: script event function
+// Value 0: first game version in which this function is valid
+// Value 1+: argument types
+// Note that the first argument is always a `trigger`, and is excluded here
+
+BlzTriggerRegisterPlayerSyncEvent=2,player,string,boolean
+_BlzTriggerRegisterPlayerSyncEvent_DisplayName="Register Synchronization Event"
+_BlzTriggerRegisterPlayerSyncEvent_Parameters="Register synchronization event by ,~Player, prefix ,~Prefix, from server ,~Boolean,"
+_BlzTriggerRegisterPlayerSyncEvent_Defaults=_,_,false
+_BlzTriggerRegisterPlayerSyncEvent_Category=TC_PLAYER
+
+BlzTriggerRegisterPlayerKeyEvent=2,player,oskeytype,oskeytypemeta,oskeydown
+_BlzTriggerRegisterPlayerKeyEvent_DisplayName="Keyboard Event (New)"
+_BlzTriggerRegisterPlayerKeyEvent_Parameters=",~Player, uses ,~Key, with modifier ,~Modifier, and key was ,~Key Action,"
+_BlzTriggerRegisterPlayerKeyEvent_Defaults=_,_,OSKEYMETA_NONE,OSKEY_KEYDOWN
+_BlzTriggerRegisterPlayerKeyEvent_Category=TC_PLAYER
+
+BTRegisterGenericFrameEvent=2,genericframeeventtype,limitop,frameeventvar
+_BTRegisterGenericFrameEvent_DisplayName="Generic Frame Event"
+_BTRegisterGenericFrameEvent_Parameters="Register frame event ,~Event,"
+_BTRegisterGenericFrameEvent_Defaults=GenFrameEventClick,LimitOpEqual,GenFrameEventVar
+_BTRegisterGenericFrameEvent_Category=TC_FRAMEHANDLE
+_BTRegisterGenericFrameEvent_ScriptName=TriggerRegisterGenericFrameEventBT
+
+
+
+//***************************************************************************
+[TriggerConditions]
+// Defines boolean condition functions
+// Key: condition function name
+// Value 0: first game version in which this function is valid
+// Value 1+: argument types
+
+OperatorCompareKey=2,oskeytype,EqualNotEqualOperator,oskeytype
+_OperatorCompareKey_DisplayName="Key Type Comparison"
+_OperatorCompareKey_Parameters=~Value," ",~Operator," ",~Value
+_OperatorCompareKey_Defaults=BlzGetTriggerPlayerKey,OperatorEqualENE,_
+_OperatorCompareKey_Category=TC_CONDITION
+
+OperatorCompareKeyMeta=2,oskeytypemeta,EqualNotEqualOperator,oskeytypemeta
+_OperatorCompareKeyMeta_DisplayName="Modifier Key Type Comparison"
+_OperatorCompareKeyMeta_Parameters=~Value," ",~Operator," ",~Value
+_OperatorCompareKeyMeta_Defaults=BlzGetTriggerPlayerMetaKey,OperatorEqualENE,_
+_OperatorCompareKeyMeta_Category=TC_CONDITION
+
+OperatorCompareFramehandle=2,framehandle,EqualNotEqualOperator,framehandle
+_OperatorCompareFramehandle_DisplayName="Frame Comparison"
+_OperatorCompareFramehandle_Parameters=~Value," ",~Operator," ",~Value
+_OperatorCompareFramehandle_Defaults=GetTriggerFrameBT,OperatorEqualENE,_
+_OperatorCompareFramehandle_Category=TC_CONDITION
+
+
+//***************************************************************************
+[TriggerActions]
+// Defines action functions
+// Key: action function name
+// Value 0: first game version in which this function is valid
+// Value 1+: argument types
+
+BlzEnableUIAutoPosition=2,enabledisableoption
+_BlzEnableUIAutoPosition_DisplayName="Enable/Disable Auto Position"
+_BlzEnableUIAutoPosition_Parameters=",~Enable/Disable, frame auto position"
+_BlzEnableUIAutoPosition_Defaults=EnableDisableEnable
+_BlzEnableUIAutoPosition_Category=TC_FRAMEHANDLE
+
+BlzHideOriginFrames=2,showhideoption
+_BlzHideOriginFrames_DisplayName="Show/Hide Origin Frames"
+_BlzHideOriginFrames_Parameters=",~Boolean, origin frames"
+_BlzHideOriginFrames_Defaults=ShowHideShow
+_BlzHideOriginFrames_Category=TC_FRAMEHANDLE
+
+BlzLoadTOCFile=2,string
+_BlzLoadTOCFile_DisplayName="Load TOC File"
+_BlzLoadTOCFile_Parameters="Load TOC ,~Filename,"
+_BlzLoadTOCFile_Defaults=
+_BlzLoadTOCFile_Category=TC_FRAMEHANDLE
+
+BlzCreateFrameBT=2,string,framehandle,integer,integer,frameevents
+_BlzCreateFrameBT_DisplayName="Create Frame"
+_BlzCreateFrameBT_Parameters="Create a ,~Frame type, frame with parent ,~Parent,, priority ,~Priority,, context ,~Context,, and enable events ,~Events,"
+_BlzCreateFrameBT_Defaults=_,BlzGetOriginFrame,0,0,_
+_BlzCreateFrameBT_Category=TC_FRAMEHANDLE
+
+BlzCreateSimpleFrameBT=2,string,framehandle,integer,frameevents
+_BlzCreateSimpleFrameBT_DisplayName="Create Simple Frame"
+_BlzCreateSimpleFrameBT_Parameters="Create a simple frame ,~Frame type, with parent ,~Parent,, context ,~Context,, and enable events ,~Events,"
+_BlzCreateSimpleFrameBT_Defaults=SIMPLEBUTTON,BlzGetOriginFrame,0,_
+_BlzCreateSimpleFrameBT_Category=TC_FRAMEHANDLE
+
+BlzCreateFrameByTypeBT=2,frametype,string,framehandle,string,integer,frameevents
+_BlzCreateFrameByTypeBT_DisplayName="Create Frame By Type"
+_BlzCreateFrameByTypeBT_Parameters="Create a ,~Frame Type, frame name ,~Name, with parent ,~Parent, inherits ,~Frame Name, context ,~Context,, and enable ,~Events,"
+_BlzCreateFrameByTypeBT_Defaults=FrameTypeBACKDROP,,BlzGetOriginFrame,EscMenuBackdrop,0,_
+_BlzCreateFrameByTypeBT_Category=TC_FRAMEHANDLE
+
+BlzDestroyFrame=2,framehandle
+_BlzDestroyFrame_DisplayName="Destroy Frame"
+_BlzDestroyFrame_Parameters="Destroy ,~Frame,"
+_BlzDestroyFrame_Defaults=
+_BlzDestroyFrame_Category=TC_FRAMEHANDLE
+
+BlzFrameSetPointBT=2,framehandle,real,real,framepointtype,framehandle,framepointtype
+_BlzFrameSetPointBT_DisplayName="Attach Frame to Frame"
+_BlzFrameSetPointBT_Parameters="Move ,~Frame, to (,~Number,, ,~Number,) relative to ,~Point Type, of ,~Frame, (from ,~Relative Point,)"
+_BlzFrameSetPointBT_Defaults=_,0.0,0.0,FramePointTopLeft,_,FramePointTopLeft
+_BlzFrameSetPointBT_Category=TC_FRAMEHANDLE
+
+BlzFrameSetAbsPointBT=2,framehandle,real,real,framepointtype
+_BlzFrameSetAbsPointBT_DisplayName="Move To Absolute Position"
+_BlzFrameSetAbsPointBT_Parameters="Move ,~Frame, to (,~Number,, ,~Number,) relative to ,~Point Type,"
+_BlzFrameSetAbsPointBT_Defaults=_,0.0,0.0,FramePointTopLeft
+_BlzFrameSetAbsPointBT_Category=TC_FRAMEHANDLE
+
+BlzFrameClearAllPoints=2,framehandle
+_BlzFrameClearAllPoints_DisplayName="Clear All Points For Frame"
+_BlzFrameClearAllPoints_Parameters="Clear all points for ,~Frame,"
+_BlzFrameClearAllPoints_Defaults=
+_BlzFrameClearAllPoints_Category=TC_FRAMEHANDLE
+
+BlzFrameSetAllPoints=2,framehandle,framehandle
+_BlzFrameSetAllPoints_DisplayName="Copy Position And Size"
+_BlzFrameSetAllPoints_Parameters="Copy position and size to ,~Frame, from ,~Frame,"
+_BlzFrameSetAllPoints_Defaults=_,_
+_BlzFrameSetAllPoints_Category=TC_FRAMEHANDLE
+
+BlzFrameSetVisibleBT=2,showhideoption,framehandle
+_BlzFrameSetVisibleBT_DisplayName="Show/Hide"
+_BlzFrameSetVisibleBT_Parameters=",~ShowHide, ,~Frame,"
+_BlzFrameSetVisibleBT_Defaults=ShowHideShow,_
+_BlzFrameSetVisibleBT_Category=TC_FRAMEHANDLE
+
+BlzFrameClick=2,framehandle
+_BlzFrameClick_DisplayName="Click Frame"
+_BlzFrameClick_Parameters="Click ,~Frame,"
+_BlzFrameClick_Defaults=
+_BlzFrameClick_Category=TC_FRAMEHANDLE
+
+BlzFrameSetText=2,framehandle,string
+_BlzFrameSetText_DisplayName="Change Text"
+_BlzFrameSetText_Parameters="Change text of ,~Frame, to ,~Text,"
+_BlzFrameSetText_Defaults=
+_BlzFrameSetText_Category=TC_FRAMEHANDLE
+
+BlzFrameAddText=2,framehandle,string
+_BlzFrameAddText_DisplayName="Add Text"
+_BlzFrameAddText_Parameters="Start new line for ,~Frame, and add ,~Text,"
+_BlzFrameAddText_Defaults=
+_BlzFrameAddText_Category=TC_FRAMEHANDLE
+
+BlzFrameSetTextSizeLimit=2,framehandle,integer
+_BlzFrameSetTextSizeLimit_DisplayName="Change Text Size Limit"
+_BlzFrameSetTextSizeLimit_Parameters="Change ,~Frame, text size limit to ,~Number,"
+_BlzFrameSetTextSizeLimit_Defaults=_,64
+_BlzFrameSetTextSizeLimit_Category=TC_FRAMEHANDLE
+
+BlzFrameSetTextColor=2,framehandle,integer
+_BlzFrameSetTextColor_DisplayName="Change Text Color"
+_BlzFrameSetTextColor_Parameters="Change text color of ,~Frame, to ,~Number,"
+_BlzFrameSetTextColor_Defaults=_,BlzConvertColor
+_BlzFrameSetTextColor_Category=TC_FRAMEHANDLE
+
+BlzFrameSetFocus=2,framehandle,boolean
+_BlzFrameSetFocus_DisplayName="Set Focus"
+_BlzFrameSetFocus_Parameters="Set focus of ,~Frame, to ,~Boolean,"
+_BlzFrameSetFocus_Defaults=_,false
+_BlzFrameSetFocus_Category=TC_FRAMEHANDLE
+
+BlzFrameSetModel=2,framehandle,modelfile,integer
+_BlzFrameSetModel_DisplayName="Change Model"
+_BlzFrameSetModel_Parameters="Change model of ,~Frame, to ,~Model, using camera index ,~Camera Index,"
+_BlzFrameSetModel_Defaults=_,_,0
+_BlzFrameSetModel_Category=TC_FRAMEHANDLE
+
+BlzFrameSetEnableBT=2,enabledisableoption,framehandle
+_BlzFrameSetEnableBT_DisplayName="Enable/Disable"
+_BlzFrameSetEnableBT_Parameters=",~Enabled, ,~Frame,"
+_BlzFrameSetEnableBT_Defaults=EnableDisableEnable,_
+_BlzFrameSetEnableBT_Category=TC_FRAMEHANDLE
+
+BlzFrameSetAlpha=2,framehandle,integer
+_BlzFrameSetAlpha_DisplayName="Change Alpha"
+_BlzFrameSetAlpha_Parameters="Change ,~Frame, alpha to ,~Number,"
+_BlzFrameSetAlpha_Defaults=_,0
+_BlzFrameSetAlpha_Category=TC_FRAMEHANDLE
+
+BlzFrameSetSpriteAnimate=2,framehandle,integer,integer
+_BlzFrameSetSpriteAnimate_DisplayName="Change Sprite Animation"
+_BlzFrameSetSpriteAnimate_Parameters="Change ,~Frame, sprite animation primary property to ,~PrimaryProp, using flag ,~Flags,"
+_BlzFrameSetSpriteAnimate_Defaults=_,0,0
+_BlzFrameSetSpriteAnimate_Category=TC_FRAMEHANDLE
+
+BlzFrameSetTexture=2,framehandle,imagefile,frametexturemode,boolean
+_BlzFrameSetTexture_DisplayName="Change Texture"
+_BlzFrameSetTexture_Parameters="Change texture of ,~Frame, to ,~Texture, with mode ,~Mode, and do blend ,~Boolean,"
+_BlzFrameSetTexture_Defaults=_,_,FrameTextureStretch,true
+_BlzFrameSetTexture_Category=TC_FRAMEHANDLE
+
+BlzFrameSetScale=2,framehandle,real
+_BlzFrameSetScale_DisplayName="Change Scale"
+_BlzFrameSetScale_Parameters="Change scale of ,~Frame, to ,~Number,"
+_BlzFrameSetScale_Defaults=_,1.0
+_BlzFrameSetScale_Category=TC_FRAMEHANDLE
+
+BlzFrameSetTooltip=2,framehandle,framehandle
+_BlzFrameSetTooltip_DisplayName="Change Tooltip"
+_BlzFrameSetTooltip_Parameters="Change tooltip of ,~Frame, to ,~Frame,"
+_BlzFrameSetTooltip_Defaults=
+_BlzFrameSetTooltip_Category=TC_FRAMEHANDLE
+
+BlzFrameCageMouse=2,framehandle,boolean
+_BlzFrameCageMouse_DisplayName="Cage Mouse Inside Frame"
+_BlzFrameCageMouse_Parameters="Cage mouse inside ,~Frame,: ,~Boolean,"
+_BlzFrameCageMouse_Defaults=_,true
+_BlzFrameCageMouse_Category=TC_FRAMEHANDLE
+
+BlzFrameSetValue=2,framehandle,real
+_BlzFrameSetValue_DisplayName="Change Value"
+_BlzFrameSetValue_Parameters="Change value of ,~Frame, to ,~Number,"
+_BlzFrameSetValue_Defaults=_,0
+_BlzFrameSetValue_Category=TC_FRAMEHANDLE
+
+BlzFrameSetMinMaxValue=2,framehandle,real,real
+_BlzFrameSetMinMaxValue_DisplayName="Change Minimum And Maximum Value"
+_BlzFrameSetMinMaxValue_Parameters="Change ,~Frame, minmum value ,~Value, and maximum value ,~Value,"
+_BlzFrameSetMinMaxValue_Defaults=_,0.0,1.0
+_BlzFrameSetMinMaxValue_Category=TC_FRAMEHANDLE
+
+BlzFrameSetStepSize=2,framehandle,real
+_BlzFrameSetStepSize_DisplayName="Change Step Size"
+_BlzFrameSetStepSize_Parameters="Change step size of ,~Frame, to ,~Number,"
+_BlzFrameSetStepSize_Defaults=_,1.0
+_BlzFrameSetStepSize_Category=TC_FRAMEHANDLE
+
+BlzFrameSetSize=2,framehandle,real,real
+_BlzFrameSetSize_DisplayName="Change Size"
+_BlzFrameSetSize_Parameters="Change size of ,~Frame, to width ,~Number, and height ,~Number,"
+_BlzFrameSetSize_Defaults=_,0.1,0.1
+_BlzFrameSetSize_Category=TC_FRAMEHANDLE
+
+BlzFrameSetVertexColor=2,framehandle,integer
+_BlzFrameSetVertexColor_DisplayName="Change Vertex Color"
+_BlzFrameSetVertexColor_Parameters="Change vertext color of ,~Simple Frame, to ,~Number,"
+_BlzFrameSetVertexColor_Defaults=_,BlzConvertColor
+_BlzFrameSetVertexColor_Category=TC_FRAMEHANDLE
+
+BlzFrameSetLevel=2,framehandle,integer
+_BlzFrameSetLevel_DisplayName="Change Level"
+_BlzFrameSetLevel_Parameters="Change level of ,~Frame, to ,~Level,"
+_BlzFrameSetLevel_Defaults=_,0
+_BlzFrameSetLevel_Category=TC_FRAMEHANDLE
+
+BlzFrameSetParent=2,framehandle,framehandle
+_BlzFrameSetParent_DisplayName="Change Parent"
+_BlzFrameSetParent_Parameters="Change parent of ,~Frame, to ,~Frame,"
+_BlzFrameSetParent_Defaults=
+_BlzFrameSetParent_Category=TC_FRAMEHANDLE
+
+BlzFrameSetFont=2,framehandle,string,real,integer
+_BlzFrameSetFont_DisplayName="Change Font"
+_BlzFrameSetFont_Parameters="Change font of ,~Frame, to ,~Filename, with height ,~Number, and flag ,~Number,"
+_BlzFrameSetFont_Defaults=_,_,0,0
+_BlzFrameSetFont_Category=TC_FRAMEHANDLE
+
+BlzFrameSetTextAlignment=2,framehandle,textaligntype,textaligntype
+_BlzFrameSetTextAlignment_DisplayName="Change Text Alignment"
+_BlzFrameSetTextAlignment_Parameters="Change text alignment of ,~Frame, to vertical ,~Vertical, and horizontal ,~Horizontal,"
+_BlzFrameSetTextAlignment_Defaults=
+_BlzFrameSetTextAlignment_Category=TC_FRAMEHANDLE
+
+BlzSendSyncData=2,string,string
+_BlzSendSyncData_DisplayName="Send Synchronization Data"
+_BlzSendSyncData_Parameters="Send synchronization data with prefix ,~Prefix, and data ,~String,"
+_BlzSendSyncData_Defaults=
+_BlzSendSyncData_Category=TC_PLAYER
+
+BlzEnableCursor=2,enabledisableoption
+_BlzEnableCursor_DisplayName="Enable/Disable Cursor"
+_BlzEnableCursor_Parameters=",~Enable/Disable, cursor"
+_BlzEnableCursor_Defaults=EnableDisableEnable
+_BlzEnableCursor_Category=TC_PLAYER
+
+BlzSetMousePos=2,integer,integer
+_BlzSetMousePos_DisplayName="Change Mouse Position"
+_BlzSetMousePos_Parameters="Change mouse position X: ,~X, Y: ,~Y,"
+_BlzSetMousePos_Defaults=400,300
+_BlzSetMousePos_Category=TC_PLAYER
+
+BlzChangeMinimapTerrainTex=2,imagefile
+_BlzChangeMinimapTerrainTex_DisplayName="Change Minimap Image"
+_BlzChangeMinimapTerrainTex_Parameters="Change minimap image to ,~image,"
+_BlzChangeMinimapTerrainTex_Defaults=
+_BlzChangeMinimapTerrainTex_Category=TC_GAME
+
+BlzSetSpecialEffectMatrixScale=2,effect,real,real,real
+_BlzSetSpecialEffectMatrixScale_DisplayName="Change 3D Scale"
+_BlzSetSpecialEffectMatrixScale_Parameters="Change ,~Special Effect, scale to (X: ,~X,, Y: ,~Y,, Z: ,~Z,)"
+_BlzSetSpecialEffectMatrixScale_Defaults=_,1.0,1.0,1.0
+_BlzSetSpecialEffectMatrixScale_Category=TC_SPECIALEFFECT
+
+BlzResetSpecialEffectMatrix=2,effect
+_BlzResetSpecialEffectMatrix_DisplayName="Reset 3D Scale"
+_BlzResetSpecialEffectMatrix_Parameters="Reset 3D scale of ,~Special Effect,"
+_BlzResetSpecialEffectMatrix_Defaults=
+_BlzResetSpecialEffectMatrix_Category=TC_SPECIALEFFECT
+
+BlzDisplayChatMessage=2,player,textchannel,string
+_BlzDisplayChatMessage_DisplayName="Display Chat Message"
+_BlzDisplayChatMessage_Parameters="Display message from ,~Player, in ,~Channel, channel with text: ,~Text,"
+_BlzDisplayChatMessage_Defaults=_,TextChannelAll,_
+_BlzDisplayChatMessage_Category=TC_PLAYER
+
+// TODO: Test this native ingame
+//BlzPauseUnitEx=2,unit,boolean
+//_BlzPauseUnitEx_DisplayName="Pause"
+//_BlzPauseUnitEx_Parameters=""
+//_BlzPauseUnitEx_Defaults=
+//_BlzPauseUnitEx_Category=TC_UNIT
+
+
+//***************************************************************************
+[TriggerCalls]
+// Defines function calls which may be used as parameter values
+// Key: Function name
+// Value 0: first game version in which this function is valid
+// Value 1: flag (0 or 1) indicating if the call can be used in events
+// Value 2: return type
+// Value 3+: argument types
+//
+// Note: Operators are specially handled by the editor
+
+BlzConvertColor=2,1,integer,integer,integer,integer,integer
+_BlzConvertColor_DisplayName="Convert Color"
+_BlzConvertColor_Parameters="Convert color (alpha: ,~Alpha,, red: ,~Red,, green: ,~Green,, blue: ,~Blue,)"
+_BlzConvertColor_Defaults=0,255,255,255
+_BlzConvertColor_Category=TC_CONVERSION
+
+BlzGetOriginFrame=2,1,framehandle,originframetype,integer
+_BlzGetOriginFrame_DisplayName="Get Origin Frame"
+_BlzGetOriginFrame_Parameters="Get origin frame ,~Type, at index ,~Index,"
+_BlzGetOriginFrame_Defaults=OriginFrameGameUI,0
+_BlzGetOriginFrame_Category=TC_FRAMEHANDLE
+
+GetLastCreatedFrameBT=2,1,framehandle
+_GetLastCreatedFrameBT_DisplayName="Last Created Frame"
+_GetLastCreatedFrameBT_Parameters="Last created frame"
+_GetLastCreatedFrameBT_Defaults=
+_GetLastCreatedFrameBT_Category=TC_FRAMEHANDLE
+
+BlzFrameIsVisible=2,1,boolean,framehandle
+_BlzFrameIsVisible_DisplayName="Is Frame Visible"
+_BlzFrameIsVisible_Parameters="Is ,~Frame, visible"
+_BlzFrameIsVisible_Defaults=
+_BlzFrameIsVisible_Category=TC_FRAMEHANDLE
+
+BlzGetFrameByName=2,1,framehandle,string,integer
+_BlzGetFrameByName_DisplayName="Frame By Name"
+_BlzGetFrameByName_Parameters=",~Frame Name, context ,~Integer,"
+_BlzGetFrameByName_Defaults=_,0
+_BlzGetFrameByName_Category=TC_FRAMEHANDLE
+
+BlzFrameGetName=2,1,string,framehandle
+_BlzFrameGetName_DisplayName="Get Frame Name"
+_BlzFrameGetName_Parameters=",~Frame, name"
+_BlzFrameGetName_Defaults=
+_BlzFrameGetName_Category=TC_FRAMEHANDLE
+
+BlzFrameGetText=2,1,string,framehandle
+_BlzFrameGetText_DisplayName="Get Text Of Frame"
+_BlzFrameGetText_Parameters="Text of ,~Frame,"
+_BlzFrameGetText_Defaults=
+_BlzFrameGetText_Category=TC_FRAMEHANDLE
+
+BlzFrameGetTextSizeLimit=2,1,integer,framehandle
+_BlzFrameGetTextSizeLimit_DisplayName="Text Size Limit"
+_BlzFrameGetTextSizeLimit_Parameters="Text size limit of ,~Frame,"
+_BlzFrameGetTextSizeLimit_Defaults=
+_BlzFrameGetTextSizeLimit_Category=TC_FRAMEHANDLE
+
+BlzFrameGetEnable=2,1,boolean,framehandle
+_BlzFrameGetEnable_DisplayName="Is Enabled"
+_BlzFrameGetEnable_Parameters="Is ,~Frame, enabled"
+_BlzFrameGetEnable_Defaults=
+_BlzFrameGetEnable_Category=TC_FRAMEHANDLE
+
+BlzFrameGetAlpha=2,1,integer,framehandle
+_BlzFrameGetAlpha_DisplayName="Get Alpha"
+_BlzFrameGetAlpha_Parameters=",~Frame, alpha"
+_BlzFrameGetAlpha_Defaults=
+_BlzFrameGetAlpha_Category=TC_FRAMEHANDLE
+
+BlzFrameGetValue=2,1,real,framehandle
+_BlzFrameGetValue_DisplayName="Get Value"
+_BlzFrameGetValue_Parameters="Value of ,~Frame,"
+_BlzFrameGetValue_Defaults=
+_BlzFrameGetValue_Category=TC_FRAMEHANDLE
+
+BlzFrameGetParent=2,1,framehandle,framehandle
+_BlzFrameGetParent_DisplayName="Parent Frame"
+_BlzFrameGetParent_Parameters="Parent frame of ,~Frame,"
+_BlzFrameGetParent_Defaults=
+_BlzFrameGetParent_Category=TC_FRAMEHANDLE
+
+BlzFrameGetHeight=2,1,real,framehandle
+_BlzFrameGetHeight_DisplayName="Get Height"
+_BlzFrameGetHeight_Parameters="Height of ,~Frame,"
+_BlzFrameGetHeight_Defaults=
+_BlzFrameGetHeight_Category=TC_FRAMEHANDLE
+
+BlzFrameGetWidth=2,1,real,framehandle
+_BlzFrameGetWidth_DisplayName="Get Width"
+_BlzFrameGetWidth_Parameters="Width of ,~Frame,"
+_BlzFrameGetWidth_Defaults=
+_BlzFrameGetWidth_Category=TC_FRAMEHANDLE
+
+GetTriggerFrameBT=2,1,framehandle,nothing
+_GetTriggerFrameBT_DisplayName="Triggering Frame"
+_GetTriggerFrameBT_Parameters="Triggering frame"
+_GetTriggerFrameBT_Defaults=
+_GetTriggerFrameBT_Category=TC_EVENTRESPONSE
+
+GetTriggerFramePlayerBT=2,1,player,nothing
+_GetTriggerFramePlayerBT_DisplayName="Triggering Frame Player"
+_GetTriggerFramePlayerBT_Parameters="Triggering frame player"
+_GetTriggerFramePlayerBT_Defaults=
+_GetTriggerFramePlayerBT_Category=TC_EVENTRESPONSE
+
+GetTriggerFrameEventBT=2,0,genericframeeventtype,nothing
+_GetTriggerFrameEventBT_DisplayName="Frame Event"
+_GetTriggerFrameEventBT_Parameters="Frame event"
+_GetTriggerFrameEventBT_Defaults=
+_GetTriggerFrameEventBT_Category=TC_EVENTRESPONSE
+
+GetTriggerFrameValueBT=2,1,real,nothing
+_GetTriggerFrameValueBT_DisplayName="Triggering Frame Value"
+_GetTriggerFrameValueBT_Parameters="Triggering frame value"
+_GetTriggerFrameValueBT_Defaults=
+_GetTriggerFrameValueBT_Category=TC_EVENTRESPONSE
+
+GetTriggerFrameTextBT=2,1,string,nothing
+_GetTriggerFrameTextBT_DisplayName="Triggering Frame String"
+_GetTriggerFrameTextBT_Parameters="Triggering frame string"
+_GetTriggerFrameTextBT_Defaults=
+_GetTriggerFrameTextBT_Category=TC_EVENTRESPONSE
+
+BlzGetTriggerSyncPrefix=2,1,string,nothing
+_BlzGetTriggerSyncPrefix_DisplayName="Synchronization Prefix"
+_BlzGetTriggerSyncPrefix_Parameters="Synchronization prefix"
+_BlzGetTriggerSyncPrefix_Defaults=
+_BlzGetTriggerSyncPrefix_Category=TC_PLAYER
+
+BlzGetTriggerSyncData=2,1,string,nothing
+_BlzGetTriggerSyncData_DisplayName="Synchronization Data"
+_BlzGetTriggerSyncData_Parameters="Synchronization data"
+_BlzGetTriggerSyncData_Defaults=
+_BlzGetTriggerSyncData_Category=TC_PLAYER
+
+BlzGetTriggerPlayerKey=2,1,oskeytype,nothing
+_BlzGetTriggerPlayerKey_DisplayName="Used Key"
+_BlzGetTriggerPlayerKey_Parameters="Used key"
+_BlzGetTriggerPlayerKey_Defaults=
+_BlzGetTriggerPlayerKey_Category=TC_PLAYER
+
+BlzGetTriggerPlayerMetaKey=2,1,oskeytypemeta,nothing
+_BlzGetTriggerPlayerMetaKey_DisplayName="Used Modifier Key"
+_BlzGetTriggerPlayerMetaKey_Parameters="Used modifier key"
+_BlzGetTriggerPlayerMetaKey_Defaults=
+_BlzGetTriggerPlayerMetaKey_Category=TC_PLAYER
+
+BlzGetTriggerPlayerIsKeyDown=2,1,boolean,nothing
+_BlzGetTriggerPlayerIsKeyDown_DisplayName="Is Key Down"
+_BlzGetTriggerPlayerIsKeyDown_Parameters="Is key down"
+_BlzGetTriggerPlayerIsKeyDown_Defaults=
+_BlzGetTriggerPlayerIsKeyDown_Category=TC_PLAYER
+
+BlzGetLocalClientHeight=2,1,integer,nothing
+_BlzGetLocalClientHeight_DisplayName="Game Window Height"
+_BlzGetLocalClientHeight_Parameters="Game window height"
+_BlzGetLocalClientHeight_Defaults=
+_BlzGetLocalClientHeight_Category=TC_PLAYER
+
+BlzGetLocalClientWidth=2,1,integer,nothing
+_BlzGetLocalClientWidth_DisplayName="Game Window Width"
+_BlzGetLocalClientWidth_Parameters="Game window width"
+_BlzGetLocalClientWidth_Defaults=
+_BlzGetLocalClientWidth_Category=TC_PLAYER
+
+BlzIsLocalClientActive=2,1,boolean,nothing
+_BlzIsLocalClientActive_DisplayName="Is Client Active"
+_BlzIsLocalClientActive_Parameters="Is client active"
+_BlzIsLocalClientActive_Defaults=
+_BlzIsLocalClientActive_Category=TC_PLAYER
+
+BlzGetMouseFocusUnit=2,1,unit,nothing
+_BlzGetMouseFocusUnit_DisplayName="Unit At Mouse Position"
+_BlzGetMouseFocusUnit_Parameters="Unit at mouse position"
+_BlzGetMouseFocusUnit_Defaults=
+_BlzGetMouseFocusUnit_Category=TC_UNIT
+
+BlzGetLocale=2,1,string,nothing
+_BlzGetLocale_DisplayName="Game Locale"
+_BlzGetLocale_Parameters="Game Locale"
+_BlzGetLocale_Defaults=
+_BlzGetLocale_Category=TC_PLAYER
+
+BlzGetSpecialEffectScale=2,1,real,effect
+_BlzGetSpecialEffectScale_DisplayName="Special Effect Scale"
+_BlzGetSpecialEffectScale_Parameters="Scale of ,~Special Effect,"
+_BlzGetSpecialEffectScale_Defaults=
+_BlzGetSpecialEffectScale_Category=TC_SPECIALEFFECT
+
+BlzGetUnitAbilityByIndex=2,1,ability,unit,integer
+_BlzGetUnitAbilityByIndex_DisplayName="Unit Ability Index"
+_BlzGetUnitAbilityByIndex_Parameters=",~Unit,'s ability index ,~Number,"
+_BlzGetUnitAbilityByIndex_Defaults=_,0
+_BlzGetUnitAbilityByIndex_Category=TC_UNIT
+

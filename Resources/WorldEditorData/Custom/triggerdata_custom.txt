@@ -1,0 +1,84 @@
+﻿[TriggerTypes]
+// Defines all trigger variable types to be used by the Script Editor
+// Key: type name
+// Value 0: first game version in which this type is valid
+// Value 1: flag (0 or 1) indicating if this type can be a global variable
+// Value 2: flag (0 or 1) indicating if this type can be used with comparison operators
+// Value 3: string to display in the editor
+// Value 4: base type, used only for custom types
+// Value 5: import type, for strings which represent files (optional)
+// Value 6: flag (0 or 1) indicating to treat this type as the base type in the editor
+
+// Trigger Variable Types
+// These are sorted so that they appear as such in the Variables dialog.
+
+
+//***************************************************************************
+[TriggerParams]
+// Defines possible values for variable types
+// Key: arbitrary text
+// Value 0: first game version in which this parameter is valid
+// Value 1: variable type
+// Value 2: code text (used in script)
+// Value 3: display text
+//
+// Note: If the code text is a literal string, surround it with backward single quotes (`),
+//       and they will be converted to double quotes in the script.
+//
+
+
+
+
+//***************************************************************************
+[TriggerEvents]
+// Defines events available in the editor
+// Key: script event function
+// Value 0: first game version in which this function is valid
+// Value 1+: argument types
+// Note that the first argument is always a `trigger`, and is excluded here
+
+InvalidECA=0,nothing
+_InvalidECA_DisplayName="Invalid Trigger Element"
+_InvalidECA_Parameters="Invalid trigger element"
+_InvalidECA_Defaults=
+_InvalidECA_Category=TC_ERROR
+
+//***************************************************************************
+[TriggerActions]
+// Defines action functions
+// Key: action function name
+// Value 0: first game version in which this function is valid
+// Value 1+: argument types
+
+RemoveLocation=2,location
+_RemoveLocation_DisplayName="Remove Point"
+_RemoveLocation_Parameters="Remove ,~Location,"
+_RemoveLocation_Category=TC_NOTHING
+
+DestroyGroup=2,group
+_DestroyGroup_DisplayName="Destroy Unit Group"
+_DestroyGroup_Parameters="Destroy ,~Unit Group,"
+_DestroyGroup_Category=TC_UNITGROUP
+
+ReturnStatement=2,Null
+_ReturnStatement_DisplayName="Return"
+_ReturnStatement_Parameters="Return ,~Value,"
+_ReturnStatement_Category=TC_NOTHING
+
+
+
+//***************************************************************************
+[TriggerCalls]
+// Defines function calls which may be used as parameter values
+// Key: Function name
+// Value 0: first game version in which this function is valid
+// Value 1: flag (0 or 1) indicating if the call can be used in events
+// Value 2: return type
+// Value 3+: argument types
+//
+// Note: Operators are specially handled by the editor
+
+GetLocalPlayer=2,0,player
+_GetLocalPlayer_DisplayName="Local Player"
+_GetLocalPlayer_Parameters="Local player"
+_GetLocalPlayer_Category=TC_NOTHING

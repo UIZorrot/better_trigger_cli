@@ -1,0 +1,99 @@
+﻿[TriggerTypes]
+// Defines all trigger variable types to be used by the Script Editor
+// Key: type name
+// Value 0: first game version in which this type is valid
+// Value 1: flag (0 or 1) indicating if this type can be a global variable
+// Value 2: flag (0 or 1) indicating if this type can be used with comparison operators
+// Value 3: string to display in the editor
+// Value 4: base type, used only for custom types
+// Value 5: import type, for strings which represent files (optional)
+// Value 6: flag (0 or 1) indicating to treat this type as the base type in the editor
+
+// Trigger Variable Types
+// These are sorted so that they appear as such in the Variables dialog.
+
+
+//***************************************************************************
+[TriggerParams]
+// Defines possible values for variable types
+// Key: arbitrary text
+// Value 0: first game version in which this parameter is valid
+// Value 1: variable type
+// Value 2: code text (used in script)
+// Value 3: display text
+//
+// Note: If the code text is a literal string, surround it with backward single quotes (`),
+//       and they will be converted to double quotes in the script.
+//
+
+
+
+
+//***************************************************************************
+[TriggerEvents]
+// Defines events available in the editor
+// Key: script event function
+// Value 0: first game version in which this function is valid
+// Value 1+: argument types
+// Note that the first argument is always a `trigger`, and is excluded here
+
+
+
+//***************************************************************************
+[TriggerActions]
+// Defines action functions
+// Key: action function name
+// Value 0: first game version in which this function is valid
+// Value 1+: argument types
+
+
+// We need to create our own 'BJ' functions here because of the integer order id thing.
+// It needs order 'Presets' (e.g. unitorderutarg) instead.
+
+BlzQueueImmediateOrderById=2,unit,unitordernotarg
+_BlzQueueImmediateOrderById_DisplayName="Issue Order With No Target Queued"
+_BlzQueueImmediateOrderById_Parameters="Order ,~Unit, to ,~Order, after existing orders"
+_BlzQueueImmediateOrderById_ScriptName=BlzQueueImmediateOrderByIdBT
+_BlzQueueImmediateOrderById_Category=TC_UNIT
+
+BlzQueuePointOrderById=2,unit,unitorderptarg,location
+_BlzQueuePointOrderById_DisplayName="Issue Order Targeting A Point Queued"
+_BlzQueuePointOrderById_Parameters="Order ,~Unit, to ,~Order, ,~Point, after existing orders"
+_BlzQueuePointOrderById_ScriptName=BlzQueuePointOrderByIdBT
+_BlzQueuePointOrderById_Defaults=_,UnitOrderMove,GetRectCenter
+_BlzQueuePointOrderById_Category=TC_UNIT
+
+BlzQueueTargetOrderById=2,unit,unitorderutarg,unit
+_BlzQueueTargetOrderById_DisplayName="Issue Order Targeting A Unit Queued"
+_BlzQueueTargetOrderById_Parameters="Order ,~Unit, to ,~Order, ,~Unit, after existing orders"
+_BlzQueueTargetOrderById_ScriptName=BlzQueueTargetOrderByIdBT
+_BlzQueueTargetOrderById_Defaults=_,UnitOrderAttackUnit,_
+_BlzQueueTargetOrderById_Category=TC_UNIT
+
+BlzQueueTargetDestructableOrderById=2,unit,unitorderdtarg,destructable
+_BlzQueueTargetDestructableOrderById_DisplayName="Issue Order Targeting A Destructible Queued"
+_BlzQueueTargetDestructableOrderById_Parameters="Order ,~Unit, to ,~Order, ,~Destructible, after existing orders"
+_BlzQueueTargetDestructableOrderById_ScriptName=BlzQueueTargetOrderByIdBT
+_BlzQueueTargetDestructableOrderById_Defaults=_,UnitOrderHarvestDestructible,_
+_BlzQueueTargetDestructableOrderById_Category=TC_UNIT
+
+BlzQueueTargetItemOrderById=2,unit,unitorderitarg,item
+_BlzQueueTargetItemOrderById_DisplayName="Issue Order Targeting An Item Queued"
+_BlzQueueTargetItemOrderById_Parameters="Order ,~Unit, to ,~Order, ,~Item, after existing orders"
+_BlzQueueTargetItemOrderById_ScriptName=BlzQueueTargetOrderByIdBT
+_BlzQueueTargetItemOrderById_Defaults=_,UnitOrderSmartItem,_
+_BlzQueueTargetItemOrderById_Category=TC_UNIT
+
+
+
+//***************************************************************************
+[TriggerCalls]
+// Defines function calls which may be used as parameter values
+// Key: Function name
+// Value 0: first game version in which this function is valid
+// Value 1: flag (0 or 1) indicating if the call can be used in events
+// Value 2: return type
+// Value 3+: argument types
+//
+// Note: Operators are specially handled by the editor
+

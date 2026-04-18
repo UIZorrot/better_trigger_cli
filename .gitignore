@@ -1,0 +1,22 @@
+## Logs
+logs/
+*.log
+debug.log
+
+## Temporary runtime artifacts
+Temp/
+tmp/
+temp/
+*.tmp
+
+## Local backup maps
+backups/
+
+## OS / Editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.user
+*.suo
